@@ -135,15 +135,6 @@ low-interception line-of-sight links).
 4. Deepa Ramesh Kumar et al., "Arduino based visible light communication between two Devices Using LiFi Technology," *ICAECA*, 2021.
 5. N. Lorriere et al., "Photovoltaic Solar Cells for Outdoor LiFi Communications," *Journal of Lightwave Technology*, 2021.
 
-## Team
-
-- Afnan Khan (4JN22EC003)
-- Mohammed Aahil (4JN22EC049)
-- Mansur Khan (4JN23EC401)
-- Subhan S (4JN23EC408)
-
-Guide: Dr. Shwetha H R, Assistant Professor, Dept. of ECE, JNNCE Shimoga.
-
 ## License
 
 Academic project — shared for portfolio purposes. Feel free to reference or
